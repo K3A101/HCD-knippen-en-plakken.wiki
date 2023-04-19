@@ -1,0 +1,2 @@
+Welcome to the HCD-knippen-en-plakken wiki!
+Voor het vak Human centred design ga ik een prototype ontwerpen voor een Specifiek persoon. Ik ga rekening houden met ontwerp principes  van Exclusive design. 
