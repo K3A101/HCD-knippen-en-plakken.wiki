@@ -30,11 +30,11 @@ Ze heeft op volgende geklikt, en komt naar de tweede paragraaf toe, ze moest eve
 ## Inzichten van het prototype
 - Om de tekst te selecteren gaat ze op de pen te drukken en dan probeer ze met de pen te slepen om de tekst te selecteren
 - Met spraak kan zeg ze “selecteer aardkorst tot en met basalt”.
-- Vind wel handig als je met een knop de tekst kan selecteren en dan met spraak de tekst kopieren en plakken. 
-Heeft as later de instructie gelezen dus de instructies waren niet duidelijk genoeg voor haar.
-Vond de eerste interactie harstikke mooi. 
-- Om naar het volgende pararaaf te gaan dacht ze eerst om naar prototype drie te gaan of de verder knop te kikken. Ze heeft besloten om op verder te klikken. 
-- Ze kan wel met de toetsenbord werken, dus ze drukt c en v in en ze kon hiermee met de toetsenbord gekopieerd en geplakt. Ze as echt blij 
+- Vind wel handig als je met een knop de tekst kan selecteren en dan met spraak de tekst kopiëren en plakken. 
+Heeft as later de instructie gelezen, dus de instructies waren niet duidelijk genoeg voor haar.
+Vond de eerste interactie hartstikke mooi. 
+- Om naar het volgende paragraaf te gaan dacht ze eerst om naar prototype drie te gaan of de verder knop te klikken. Ze heeft besloten om op verder te klikken. 
+- Ze kan wel met de toetsenbord werken, dus ze drukt c en v in en ze kon hiermee met het toetsenbord gekopieerd en geplakt. Ze as echt blij 
 
 
 
