@@ -17,7 +17,8 @@ Haar computer tussen haar hoofd, armen en benen zijn kapot. Dus ze heeft geen co
 - Ze kan niet typen, ze typt met spraak met een spraaksoftware
 - Ze gebruik de tekentablet alleen als een muis. 
   - Ze beweegt wel met de pen heen en weer maar niet zo goed
-- Ze gebruik een Wacom intuos S tekentablet, ze heeft het al heel lang. 
+- Ze gebruik een Wacom intuos S tekentablet, ze heeft het al heel lang.
+- De tablet zet ze aan de rechterkant van de laptop 
 - Spraak software die ze gebruikt is Dragon 6, maar volgende week gaat ze dragon 16 installeren
 - Ze gebruik de internet niet om te schrijven maar alleen in Microsoft word
 
